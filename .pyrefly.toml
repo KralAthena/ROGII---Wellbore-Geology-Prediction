@@ -1,0 +1,8 @@
+# Pyrefly configuration
+# Suppresses false-positive "Cannot find module" errors for
+# packages (numpy, pandas, lightgbm, xgboost, catboost, matplotlib, scipy)
+# that are installed in the Kaggle environment but not locally.
+
+[pyrefly]
+ignore_missing_imports = true
+permissive_ignores = true

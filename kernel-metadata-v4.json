@@ -1,0 +1,20 @@
+{
+  "id": "kralathena/rogii-wellbore-geology-v4",
+  "title": "ROGII Wellbore Geology V4",
+  "code_file": "notebook_v4.ipynb",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "rogii-wellbore-geology-prediction"
+  ],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "None"
+}

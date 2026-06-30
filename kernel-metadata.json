@@ -1,0 +1,14 @@
+{
+  "id": "kralathena/notebook6ff80dd887",
+  "title": "notebook6ff80dd887",
+  "code_file": "pipeline_v3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": ["rogii-wellbore-geology-prediction"],
+  "kernel_sources": []
+}
